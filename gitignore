@@ -1,0 +1,84 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+*.whl
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Jupyter / Colab ───────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model files (large — store on HuggingFace Hub instead) ───
+*.pte
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+phone_model/
+checkpoints/
+
+# ── Config / keys ─────────────────────────────────────────────
+.env
+*.key
+*.pem
+secrets.json
+
+# ── Android build artifacts ───────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+local.properties
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+
+# ── iOS / macOS ───────────────────────────────────────────────
+*.xcworkspace
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V4
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ── Logs / temp ───────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+commandlinetools*.zip
+pytorch_model_converted.bin
+0.6B_config.json
